@@ -1,8 +1,6 @@
 # ts2sova-generator
 
 Generates Sova frontend interop bindings from TypeScript `.d.ts` declarations.
-Sister project to [browserx-generator](../browserx-generator/) — same shape,
-different source.
 
 ## Quick start
 
