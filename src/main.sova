@@ -1,8 +1,0 @@
-package lodash_smoke on frontend
-import "lodash"
-
-func boot() {
-    let ld = lodash.wrap()
-    let v = ld.VERSION()
-    println("lodash version: " + v)
-}
