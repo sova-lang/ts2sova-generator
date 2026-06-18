@@ -1,0 +1,14 @@
+{
+  "name": "ts2sova-generator",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "bun run src/main.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "dependencies": {
+    "typescript": "^5.7.0"
+  }
+}
